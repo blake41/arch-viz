@@ -53,6 +53,10 @@ Key interaction patterns:
 - **Step-through animations** — play/pause/scrub through sequential processes
 - **Scroll-triggered sections** — progressive disclosure with keyboard navigation
 
+## Lineage & inspirations
+
+These commands sit on the shoulders of a specific lineage of practitioners working on interactive explanation. See [LINEAGE.md](./LINEAGE.md) for full credits — Paraschopra, Distill.pub, Bret Victor's Tangle, alexanderop/walkthrough, and others.
+
 ## License
 
 MIT
